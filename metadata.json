@@ -1,0 +1,5 @@
+{
+  "name": "GeoTag AI by Popy",
+  "description": "An intelligent image analysis tool that extracts geolocation data from your photos, displays it on a map, and uses Gemini to generate a creative caption for the scene.",
+  "requestFramePermissions": []
+}
